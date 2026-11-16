@@ -8,6 +8,14 @@
       "icon": "https://hrvojebencik.github.io/prism-loop/icon-256.png",
       "ios": "https://apps.apple.com/app/id6825379464",
       "android": "https://play.google.com/store/apps/details?id=dev.hrvojebencik.prismloop"
+    },
+    {
+      "id": "mine-crawler",
+      "name": "Mine Crawler",
+      "tagline": "Minesweeper that never ends.",
+      "icon": "https://hrvojebencik.github.io/mine-crawler/icon-256.png",
+      "ios": "https://apps.apple.com/app/id6760539827",
+      "android": "https://play.google.com/store/apps/details?id=dev.hrvojebencik.mine_crawler"
     }
   ]
 }
