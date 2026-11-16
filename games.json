@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "prism-loop",
+      "name": "Prism Loop",
+      "tagline": "One tap. Sort the light.",
+      "icon": "https://hrvojebencik.github.io/prism-loop/icon-256.png",
+      "ios": "https://apps.apple.com/app/id6825379464",
+      "android": "https://play.google.com/store/apps/details?id=dev.hrvojebencik.prismloop"
+    }
+  ]
+}
